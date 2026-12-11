@@ -9,8 +9,8 @@ description = "AI-Powered business support chat system for django"
 authors = ["Amin Dehghan Dehnavi <amin.dehghandehnavi@gmail.com>"]
 license = "MIT"
 readme = "README.md"
-homepage = "https://github.com/mrsins02/django_supportal"
-repository = "https://github.com/mrsins02/django_supportal"
+homepage = "https://github.com/dehghandehnaviamin/django_supportal"
+repository = "https://github.com/dehghandehnaviamin/django_supportal"
 keywords = ["django", "ai", "chat", "support", "openai", "rag"]
 classifiers = [
     "Development Status :: 4 - Beta",
